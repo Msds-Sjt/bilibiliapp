@@ -1,0 +1,91 @@
+/**
+ * Bilibili 仿站样式变量
+ */
+
+/* 颜色变量 */
+$bili-color-primary: #FB7299;
+$bili-color-primary-light: #FC8BAB;
+$bili-color-primary-dark: #E55A82;
+$bili-color-success: #4CD964;
+$bili-color-warning: #FF916A;
+$bili-color-error: #FF3B52;
+
+/* 文字颜色 */
+$bili-text-color: #212121;
+$bili-text-color-secondary: #9499A0;
+$bili-text-color-tertiary: #B2B2B2;
+$bili-text-color-white: #FFFFFF;
+
+/* 背景颜色 */
+$bili-bg-color: #FFFFFF;
+$bili-bg-color-page: #F4F4F4;
+$bili-bg-color-card: #FFFFFF;
+$bili-bg-color-hover: #F5F5F5;
+$bili-bg-color-tag: #E3E5E7;
+
+/* 边框颜色 */
+$bili-border-color: #E3E5E7;
+$bili-border-color-light: #F1F1F1;
+
+/* 尺寸变量 */
+$bili-font-size-xs: 10px;
+$bili-font-size-sm: 12px;
+$bili-font-size-base: 14px;
+$bili-font-size-lg: 16px;
+$bili-font-size-xl: 18px;
+$bili-font-size-xxl: 22px;
+
+/* Border Radius */
+$bili-radius-sm: 4px;
+$bili-radius-base: 6px;
+$bili-radius-md: 8px;
+$bili-radius-lg: 12px;
+$bili-radius-circle: 50%;
+
+/* 间距 */
+$bili-spacing-xs: 4px;
+$bili-spacing-sm: 8px;
+$bili-spacing-base: 12px;
+$bili-spacing-lg: 16px;
+$bili-spacing-xl: 20px;
+$bili-spacing-xxl: 24px;
+
+/* 通用工具类 */
+.flex {
+	display: flex;
+}
+
+.flex-column {
+	flex-direction: column;
+}
+
+.flex-center {
+	align-items: center;
+	justify-content: center;
+}
+
+.flex-between {
+	justify-content: space-between;
+}
+
+.flex-wrap {
+	flex-wrap: wrap;
+}
+
+.flex-1 {
+	flex: 1;
+}
+
+.text-ellipsis {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.text-ellipsis-2 {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
